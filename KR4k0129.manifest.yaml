@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR4k0129/v1
+canonical_location: https://kanripo.org/bkk/KR4k0129/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0129_000.yaml, hash: 'sha256:4c7151761f38f644da19c701a83250a85fd64a5b5560ed271528692c5b8eb7ca'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0129_000.markers.yaml, hash: 'sha256:e5e2458615ffd7f38e26f8038945df391821405992dcd24f14a54ac27e0169ba'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0129_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 19470
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 河東記
+  identifiers:
+    krp: KR4k0129
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0129.xml
+  edition:
+    short: bkk
+hash: sha256:dfecd6bedec342b3b46607028df38eba017a9fd08a9ba39adb24b7de5af54282
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
